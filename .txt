@@ -1,0 +1,5 @@
+1. Abrir o SQL Server Management Studio
+2. Criar um banco de dados desafioSTi3
+3. Executar o arquivo banco.sql no banco criado
+4. Abrir o arquivo ProjetoVB.slnx no Visual Studio
+5. Executar o projeto

@@ -1,0 +1,36 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "T:\\testeVb\\desafioSTi3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D28EC0C4-6587-3AB3-36D3-86F3FB66B922}|desafioSTi3.vbproj|t:\\testevb\\desafiosti3\\forms\\fmcadastro.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{D28EC0C4-6587-3AB3-36D3-86F3FB66B922}|desafioSTi3.vbproj|solutionrelative:forms\\fmcadastro.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "fmCadastro.vb [Projeto]",
+              "DocumentMoniker": "T:\\testeVb\\desafioSTi3\\Forms\\fmCadastro.vb",
+              "RelativeDocumentMoniker": "Forms\\fmCadastro.vb",
+              "ToolTip": "T:\\testeVb\\desafioSTi3\\Forms\\fmCadastro.vb [Projeto]",
+              "RelativeToolTip": "Forms\\fmCadastro.vb [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-17T21:57:45.403Z",
+              "EditorCaption": " [Projeto]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
